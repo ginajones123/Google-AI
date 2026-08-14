@@ -1,0 +1,6 @@
+{
+  "name": "Interactive CSV Dashboard Studio",
+  "description": "Automatically parses user-supplied CSV files to generate interactive dashboards, KPI metrics, dynamic charts, statistical summaries, filtering, and AI-powered insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
